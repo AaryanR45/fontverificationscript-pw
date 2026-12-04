@@ -26,7 +26,7 @@ const PAGES = [
   "/project/tern/",
   "/project/youth-first-justice-collaborative/",
 ];
-const BASE_URL = "https://outsidedev1.wpengine.com";
+const BASE_URL = "https://outside.studio/";
 
 test.describe("Audit global stylesheets for font migration", () => {
   for (const path of PAGES) {
